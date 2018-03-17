@@ -7,6 +7,8 @@ These scripts were created using Dragon NaturallySpeaking Professional Individua
 Also some of the scripts refer to an external script file and will begin with the following line:
 '#Uses"C:\Users\Mark\Documents\ASGF.txt"
 
+[https://github.com/Mark-Phillipson/DragonScripts/blob/master/ASGF.txt](https://github.com/Mark-Phillipson/DragonScripts/blob/master/ASGF.txt)
+
 This file is also available under code and can be downloaded. Wherever you decide to download it, you will also need to edit each script to point to the actual location on your computer. This file contains the general functions that more than one script use along with the database connection strings.
 
 If you wish to import a specific command from the MyCommands.xml file please follow the following steps:
