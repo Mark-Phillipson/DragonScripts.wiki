@@ -9,3 +9,10 @@ With this in mind I use the following scripts to enable the following commands:
 * Lower Alpha Bravo Charlie => abc
 * Alpha Hyphen Bravo Charlie => A-BC
 
+With the scripts you can enter small words between two and six characters long. With the optional prefixes of:
+
+* Mixed
+* Lower
+* Upper (Default so not required)
+
+Please note it is not advisable to use the scripts when you have fulltext control. It is better to spell out normally so that Dragon can learn the small words.
