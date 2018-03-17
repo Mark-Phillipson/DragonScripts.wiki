@@ -1,3 +1,6 @@
 Welcome to the DragonScripts wiki!
 
 [How to Import Commands](https://github.com/Mark-Phillipson/DragonScripts/wiki/How-to-Import-a-Specific-Command)
+
+The Advanced Scripts are written using VBA which is a subset of Visual Basic 6.0.
+
