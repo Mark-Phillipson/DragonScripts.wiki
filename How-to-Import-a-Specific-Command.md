@@ -27,6 +27,6 @@ If you wish to import a specific command from the MyCommands.xml file please fol
 
 * Once you have selected the file you will be asked to check the file against the XML definition. Say yes to this.
 
-* Then you should get the import commands dialog box. Follow the steps in the following screenshot to 4 example import the Enter Timestamp command:
+* Then you should get the import commands dialog box. Follow the steps in the following screenshot to for example import the Enter Timestamp command:
 
 ![Import Commands Dialog](https://github.com/Mark-Phillipson/DragonScripts/blob/master/ImportDragonCommands.png)
