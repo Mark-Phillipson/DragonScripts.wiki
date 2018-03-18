@@ -16,5 +16,6 @@ Note if you do edit the database and add new languages or categories, then you w
 
 Here is an example of the data as it is seen in the Microsoft Access application:
 
-
+[Image Link](https://github.com/Mark-Phillipson/DragonScripts/blob/master/CustomIntelliSense.png)
+![Custom IntelliSense User interface](https://github.com/Mark-Phillipson/DragonScripts/blob/master/CustomIntelliSense.png)
 
