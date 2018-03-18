@@ -5,6 +5,7 @@ Note this script does use a SQL Server database for its source.  Please see the 
 For a demonstration on its use please see the following video:
 
 [Custom IntelliSense](https://www.youtube.com/watch?v=29zoOylLseQ)
+[IntelliSense Folders](https://www.screencast.com/t/hM2fFKbv)
 
 For example you can say things like:
 
