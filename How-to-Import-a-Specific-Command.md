@@ -1,6 +1,6 @@
 # Import Commands
 
-These scripts were created using Dragon NaturallySpeaking Professional Individual 15.  Note you will need the Professional Individual version in order import and edit the scripts.  Please note some of these commands use an SQL Server database which will not be available on your computer, so these script will not work!
+These scripts were created using Dragon NaturallySpeaking Professional Individual 15.  Note you will need the Professional Individual version in order to import and edit the scripts.  Please note some of these commands use an SQL Server database which will not be available on your computer, so these script will not work!
 
 ![Dragon About](https://github.com/Mark-Phillipson/DragonScripts/blob/master/DragonAbout.png)
 
