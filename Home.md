@@ -4,3 +4,5 @@ Welcome to the DragonScripts wiki!
 
 The Advanced Scripts are written using VBA which is a subset of Visual Basic 6.0.
 
+
+[Advanced Scripting Help](http://www.nuance.com/products/help/dragon/dragon-for-pc/scriptref/Content/scrptref/scripting_language_quickref.htm)
