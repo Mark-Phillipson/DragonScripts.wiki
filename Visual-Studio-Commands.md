@@ -13,4 +13,4 @@ One of the most useful commands that comes to mind is the ability to find and hi
 * Find Following Variable
 * Find Previous Variable
 
-![Find Command](https://github.com/Mark-Phillipson/DragonScripts/blob/master/FindCommand.png)
+![Find Command](https://github.com/Mark-Phillipson/DragonScripts/blob/master/Images/FindCommand.png)
