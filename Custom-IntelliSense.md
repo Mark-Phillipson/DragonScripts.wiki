@@ -12,7 +12,9 @@ For example you can say things like:
 
 C# Statements => this will show a list of available statements on the screen. You can say one of the items on the list and it will be pasted into the current application.
 
-Please note the Edit List option in the list will not work as it will try to open a Microsoft Access front end application that does not exist on your computer. Currently this application has other functionality mixed in with it so cannot be uploaded.  Upon request I could split out the functionality into a separate application and upload it.
+Please note the Edit List option in the list will not work as it will try to open a Microsoft Access front end application that does not exist on your computer. 
+
+You can manually download and open the [Microsoft Access front-end](https://github.com/Mark-Phillipson/DragonScripts/blob/master/DragonScripts.accdb)
 
 Note if you do edit the database and add new languages or categories, then you would also have to add these to the lists in the advanced scripts for it to work.
 
