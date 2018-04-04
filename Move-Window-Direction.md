@@ -8,7 +8,7 @@ It's the equivalent of pressing the Windows and shift and a direction key.
 
 How to download, follow the following link and right click the WindowsKeyDirection.xml file and select save as target or similar depending on the current Internet browser you are using.
 
-[Click Here](https://github.com/Mark-Phillipson/DragonScripts/blob/master/WindowsKeyDirection.xml)
+[Click Here](https://github.com/Mark-Phillipson/DragonScripts)
 
 Please see the following link on how to import into the Command Browser:
 
