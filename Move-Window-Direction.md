@@ -8,3 +8,5 @@ It's the equivalent of pressing the Windows and shift and a direction key.
 
 Please see the following link on how to import into the Command Browser:
 
+[How to Import](https://github.com/Mark-Phillipson/DragonScripts/wiki/How-to-Import-a-Specific-Command)
+
