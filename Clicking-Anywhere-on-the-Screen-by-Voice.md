@@ -1,0 +1,31 @@
+There are several options that enable you to click on places on the screen:
+
+KnowBrainer Display Numbers (have to show each time, only works for current window)
+SpeechStart+ Show Numbers (not sure have not used for several years)
+VoiceComputer shown numbers/intags (Numbers show all the time even if you do not want them, only works for the current window)
+MouseGrid (only useful for a single monitor and then very cumbersome)
+
+Another alternative which by no means is perfect, but is doable and works for any part of the multiple screen real estate.
+Think of it like MouseGrid with letters instead of numbers that are permanently visible.  These are positioned at 50 pixel intervals and physically stuck to the edge of your monitor using a Pritt stick.
+
+For example the top and bottom of the monitors would go from  A-Z and then 1-7 and the side of the monitors would go from A-T.
+
+Then the commands would be:
+
+Arrow <screencoordinates> <screencoordinates>
+this would position the mouse on Monitor 1
+
+Screen <screencoordinates> <screencoordinates>
+This would position the mouse on Monitor 2
+
+Click <screencoordinates> <screencoordinates>
+This would click the screen at the set coordinates on Monitor 1
+
+Touch <screencoordinates> <screencoordinates>
+This would click the screen at the set coordinates on Monitor 2
+
+
+
+
+
+
