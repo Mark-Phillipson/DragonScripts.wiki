@@ -39,3 +39,14 @@ Example screenshot importing the command from the KnowBrainer scripts XML file:
 [KnowBrainer Scripts XML file](https://github.com/Mark-Phillipson/DragonScripts/blob/master/MyKBCommands%20-%20Copy.xml)
 
 
+A very similar command can be seen above, below the command highlighted by the arrow.
+
+This enables you to click anywhere on a horizontal line which has been given a name.
+
+For example you can say:
+
+Taskbar Tango 5
+
+Ribbon Bravo 9
+
+Title bar Zulu 4
