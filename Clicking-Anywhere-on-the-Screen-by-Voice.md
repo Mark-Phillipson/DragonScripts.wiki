@@ -20,16 +20,16 @@ For example the top and bottom of the monitors would go from  A-Z and then 1-7 a
 
 Then the KnowBrainer voice commands would be:
 
-Arrow <screencoordinates> <screencoordinates>
+Arrow Alpha Bravo
 this would position the mouse on Monitor 1
 
-Screen <screencoordinates> <screencoordinates>
+Screen One Hotel
 This would position the mouse on Monitor 2
 
-Click <screencoordinates> <screencoordinates>
+Click Foxtrot Mike
 This would click the screen at the set coordinates on Monitor 1
 
-Touch <screencoordinates> <screencoordinates>
+Touch Romeo Zulu
 This would click the screen at the set coordinates on Monitor 2
 
 Example screenshot importing the command from the KnowBrainer scripts XML file:
