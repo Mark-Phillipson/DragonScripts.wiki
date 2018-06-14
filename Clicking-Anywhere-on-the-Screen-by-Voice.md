@@ -32,6 +32,11 @@ This would click the screen at the set coordinates on Monitor 1
 Touch Romeo Zulu
 This would click the screen at the set coordinates on Monitor 2
 
+Please note this script has only been tested with multiple monitors with the following screen resolution:
+
+**Width: 1680 pixels by Height: 1050 pixels**
+
+
 Example screenshot importing the command from the KnowBrainer scripts XML file:
 
 ![Screenshot](https://github.com/Mark-Phillipson/DragonScripts/blob/master/Images/KnowBrainerImportCommandWizardScreenCommand.png)
