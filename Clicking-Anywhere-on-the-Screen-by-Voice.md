@@ -32,7 +32,7 @@ This would click the screen at the set coordinates on Monitor 2
 
 Example screenshot importing the command from the KnowBrainer scripts XML file:
 
-
+![Screenshot](https://github.com/Mark-Phillipson/DragonScripts/blob/master/Images/KnowBrainerImportCommandWizardScreenCommand.png)
 
 
 
