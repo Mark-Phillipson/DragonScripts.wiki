@@ -14,6 +14,8 @@ Another alternative which by no means is perfect as it only gets you in the ball
 
 Think of it like MouseGrid with letters instead of numbers that are permanently visible.  These are positioned at 50 pixel intervals and physically stuck to the edge of your monitor using a Pritt stick.  Please see the image: 
 
+![Screenshot](https://raw.githubusercontent.com/Mark-Phillipson/DragonScripts/master/Images/ScreenCoordinates.jpg)
+
 For example the top and bottom of the monitors would go from  A-Z and then 1-7 and the side of the monitors would go from A-T.
 
 Then the KnowBrainer voice commands would be:
