@@ -36,6 +36,6 @@ Example screenshot importing the command from the KnowBrainer scripts XML file:
 
 ![Screenshot](https://github.com/Mark-Phillipson/DragonScripts/blob/master/Images/KnowBrainerImportCommandWizardScreenCommand.png)
 
-
+[KnowBrainer Scripts XML file](https://github.com/Mark-Phillipson/DragonScripts/blob/master/MyKBCommands%20-%20Copy.xml)
 
 
