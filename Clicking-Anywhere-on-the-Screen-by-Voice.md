@@ -36,6 +36,7 @@ Please note this script has only been tested with multiple monitors with the fol
 
 **Width: 1680 pixels by Height: 1050 pixels**
 
+Another advantage is that this will work on any application on any monitor. It will even work on an application that is not the current application. When I say any application I also mean Remote Desktop or Team Viewer. Basically any application that is visible on one of the multiple monitors.
 
 Example screenshot importing the command from the KnowBrainer scripts XML file:
 
