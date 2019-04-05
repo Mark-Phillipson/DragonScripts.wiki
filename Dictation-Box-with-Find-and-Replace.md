@@ -11,8 +11,8 @@ A fairly simple Windows Forms C# application that includes:
 
 For speed best to call from a DVC Script for example:
 
-SendSystemKeys "{Ctrl+c}"
-AppBringUp "C:\Users\MPhil\source\repos\DictationBoxMSP\DictationBoxMSP\bin\Release\DictationBoxMSP.exe"
-SendSystemKeys "{Ctrl+v}"
-SendSystemKeys "{Ctrl+a}"
+`SendSystemKeys "{Ctrl+c}"`
+`AppBringUp "C:\Users\MPhil\source\repos\DictationBoxMSP\DictationBoxMSP\bin\Release\DictationBoxMSP.exe"`
+`SendSystemKeys "{Ctrl+v}"`
+`SendSystemKeys "{Ctrl+a}"`
 
