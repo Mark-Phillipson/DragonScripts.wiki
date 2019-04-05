@@ -8,3 +8,11 @@ A fairly simple Windows Forms C# application that includes:
 * Convert the current dictation to camel case i.e. similar to Variable except the first character is always lowercase
 
 [https://github.com/Mark-Phillipson/ProgrammingDictationBox](https://github.com/Mark-Phillipson/ProgrammingDictationBox)
+
+For speed best to call from a DVC Script for example:
+
+SendSystemKeys "{Ctrl+c}"
+AppBringUp "C:\Users\MPhil\source\repos\DictationBoxMSP\DictationBoxMSP\bin\Release\DictationBoxMSP.exe"
+SendSystemKeys "{Ctrl+v}"
+SendSystemKeys "{Ctrl+a}"
+
