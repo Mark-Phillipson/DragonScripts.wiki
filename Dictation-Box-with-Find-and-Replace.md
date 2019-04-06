@@ -6,6 +6,7 @@ A fairly simple Windows Forms C# application that includes:
 * Ability to set the transparency to 50% by clicking the window button
 * Convert the current dictation to a variable i.e. capitalising each word and remove spaces
 * Convert the current dictation to camel case i.e. similar to Variable except the first character is always lowercase
+* Maximise the dictation box and the controls will resize accordingly
 
 [https://github.com/Mark-Phillipson/ProgrammingDictationBox](https://github.com/Mark-Phillipson/ProgrammingDictationBox)
 
