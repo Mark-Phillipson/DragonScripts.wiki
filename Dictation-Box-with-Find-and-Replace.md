@@ -10,12 +10,15 @@ A fairly simple Windows Forms C# application that includes:
 
 [https://github.com/Mark-Phillipson/ProgrammingDictationBox](https://github.com/Mark-Phillipson/ProgrammingDictationBox)
 
-[Setup File Link](https://github.com/Mark-Phillipson/ProgrammingDictationBox/raw/master/Setup/Setup.msi)
+[Download Installation File (Setup.msi)](https://github.com/Mark-Phillipson/ProgrammingDictationBox/raw/master/Setup/Setup.msi)
 
 For speed best to call from a DVC Script for example:
 
 `SendSystemKeys "{Ctrl+c}"`
+
 `AppBringUp "C:\Program Files (x86)\MSP Systems\Speech Recognition Helpers\DictationBoxMSP.exe"`
+
 `SendSystemKeys "{Ctrl+v}"`
+
 `SendSystemKeys "{Ctrl+a}"`
 
