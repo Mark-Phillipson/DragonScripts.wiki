@@ -10,7 +10,7 @@ A fairly simple Windows Forms C# application that includes:
 
 [https://github.com/Mark-Phillipson/ProgrammingDictationBox](https://github.com/Mark-Phillipson/ProgrammingDictationBox)
 
-[Setup File Link](https://github.com/Mark-Phillipson/ProgrammingDictationBox/blob/master/Setup/Setup.msi)
+[Setup File Link](https://github.com/Mark-Phillipson/ProgrammingDictationBox/raw/master/Setup/Setup.msi)
 
 For speed best to call from a DVC Script for example:
 
