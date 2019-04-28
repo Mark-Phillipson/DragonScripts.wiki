@@ -19,11 +19,13 @@ It requires a list, which then sends as commandline arguments to the EXE as foll
 `upper-right`
 `lower-right`
 
-I have a KnowBrainer Script called Arrow <MouseControl> and the script is as follows:
+I have a KnowBrainer Script called Arrow with the above list called MouseControl and the script is as follows:
 
-`Sub Main
-  Shell "C:\Program Files (x86)\MSP Systems\Speech Recognition Helpers\MouseControl.exe" _
-  & " /" & ListVar1,vbHide
-End Sub`
+`Sub Main`
+
+  `Shell "C:\Program Files (x86)\MSP Systems\Speech Recognition Helpers\MouseControl.exe"
+  & " /" & ListVar1,vbHide`
+
+`End Sub`
 
 [Download Installation File (Setup.msi)](https://github.com/Mark-Phillipson/ProgrammingDictationBox/raw/master/Setup/Setup.msi)
