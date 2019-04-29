@@ -28,7 +28,9 @@ I have a KnowBrainer Script called Arrow with the above list called MouseControl
 
 `End Sub`
 
-To change the speed of the mouse, this cannot be done while the mouse is moving but can be changed in advance. It is done by sending the amount of delay. For example 2 would be moving very fast and 500 would be moving very slow.
+To change the speed of the mouse, this can be changed in by specifying a delay number. It is done by sending the amount of delay. For example 2 would be moving very fast and 500 would be moving very slow.
+
+The command can be issued while the mouse is moving, the system should remember the new setting and change the speed dynamically. Also the next time a mouse movement command is issued it will use this setting.
 
 To do this I have another KnowBrainer Command, also called Arrow but with a number list 0to500 instead of the list above.
 
