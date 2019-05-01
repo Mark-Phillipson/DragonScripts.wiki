@@ -10,3 +10,8 @@ Camel my variable name => myVariableName
 variable my variable name => MyVariableName
 
 [Camel Dictation](https://github.com/Mark-Phillipson/DragonScripts/blob/master/Camel_Dictation.xml)
+
+This can also be done from the Custom Dictation:
+
+[Large Image](https://github.com/Mark-Phillipson/DragonScripts/raw/master/Images/CustomDictationBox.png)
+![Custom Dictation Box Image](https://github.com/Mark-Phillipson/DragonScripts/raw/master/Images/CustomDictationBox.png)
