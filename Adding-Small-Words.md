@@ -16,3 +16,7 @@ With the scripts you can enter small words between two and six characters long. 
 * Upper (Default so not required)
 
 Please note it is not advisable to use the scripts when you have fulltext control. It is better to spell out normally so that Dragon can learn the small words.
+
+The KnowBrainer version can be imported from the KnowBrainer XML file and can be viewed in the following screenshot:
+
+![Browse KnowBrainer Scripts Form](https://github.com/Mark-Phillipson/DragonScripts/raw/master/Images/BrowseKnowBrainerCommands.png)
