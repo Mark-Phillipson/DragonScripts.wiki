@@ -20,3 +20,5 @@ Please note it is not advisable to use the scripts when you have fulltext contro
 The KnowBrainer version can be imported from the KnowBrainer XML file and can be viewed in the following screenshot:
 
 ![Browse KnowBrainer Scripts Form](https://github.com/Mark-Phillipson/DragonScripts/raw/master/Images/BrowseKnowBrainerCommands.png)
+
+[Please click this link to see a larger version of the screenshot](https://github.com/Mark-Phillipson/DragonScripts/raw/master/Images/BrowseKnowBrainerCommands.png)
