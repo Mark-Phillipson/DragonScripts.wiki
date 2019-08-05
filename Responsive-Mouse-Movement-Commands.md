@@ -28,7 +28,7 @@ I have a KnowBrainer Script called Arrow with the above list called MouseControl
 
 `End Sub`
 
-![Arrow Mouse Control](https://raw.githubusercontent.com/Mark-Phillipson/DragonScripts/master/Images/ArrowMouseControl.png)
+[Script Example](https://raw.githubusercontent.com/Mark-Phillipson/DragonScripts/master/Images/ArrowMouseControl.png)
 
 To change the speed of the mouse, this can be changed in by specifying a delay number. It is done by sending the amount of delay. For example 2 would be moving very fast and 500 would be moving very slow.
 
