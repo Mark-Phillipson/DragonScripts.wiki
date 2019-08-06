@@ -20,10 +20,10 @@ For example the top and bottom of the monitors would go from  A-Z and then 1-7 a
 
 Then the KnowBrainer voice commands would be:
 
-Arrow Alpha Bravo
+Left Alpha Bravo
 this would position the mouse on Monitor 1
 
-Screen One Hotel
+Right One Hotel
 This would position the mouse on Monitor 2
 
 Click Foxtrot Mike
@@ -36,7 +36,7 @@ Please note this script has only been tested with multiple monitors with the fol
 
 **Width: 1680 pixels by Height: 1050 pixels**
 
-Another advantage is that this will work on any application on any monitor. It will even work on an application that is not the current application. When I say any application I also mean Remote Desktop or Team Viewer. Basically any application that is visible on one of the multiple monitors.
+Another advantage is that this will work on any application on any monitor. It will even work on an application that is not the current application. When I say any application I also mean Remote Desktop or Team Viewer. Basically any application that is visible on one of the multiple monitors. It is also very useful for PC Full Screen Games.
 
 Example screenshot importing the command from the KnowBrainer scripts XML file:
 
