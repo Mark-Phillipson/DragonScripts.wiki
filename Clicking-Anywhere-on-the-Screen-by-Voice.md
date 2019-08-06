@@ -10,7 +10,7 @@ VoiceComputer shown numbers/custom intags (Numbers show all the time, only works
 
 MouseGrid (only useful for a single monitor and then very cumbersome)
 
-Another alternative which by no means is perfect as it only gets you in the ballpark within 50 pixels, but is doable and works for any part of the multiple screen real estate.
+Another alternative which by no means is perfect as it only gets you in the ballpark within 50 pixels, but is doable and works for any part of the multiple screen real estate. If it doesn't get you to the exact right position, you may have to use a mouse move command. It works quite well with screens designed for touch as they tend to have quite large buttons/controls.
 
 Think of it like MouseGrid with letters instead of numbers that are permanently visible.  These are positioned at 50 pixel intervals and physically stuck to the edge of your monitor using a Pritt stick.  Please see the image: 
 
