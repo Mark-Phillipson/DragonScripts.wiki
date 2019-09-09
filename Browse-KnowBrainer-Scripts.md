@@ -15,3 +15,5 @@ The following setup should install the application in the following location:
 The installation should also put a shortcut on your desktop.
 
 [Download Installation File (Setup.msi)](https://github.com/Mark-Phillipson/ProgrammingDictationBox/raw/master/Setup/Setup.msi)
+
+[Example Video](https://www.screencast.com/t/LReujfAw)
