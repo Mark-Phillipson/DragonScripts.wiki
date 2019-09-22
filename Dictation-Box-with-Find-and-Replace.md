@@ -8,9 +8,9 @@ A fairly simple Windows Forms C# application that includes:
 * Convert the current dictation to camel case i.e. similar to Variable except the first character is always lowercase
 * Maximise the dictation box and the controls will resize accordingly
 
-[https://github.com/Mark-Phillipson/ProgrammingDictationBox](https://github.com/Mark-Phillipson/ProgrammingDictationBox)
+[https://github.com/Mark-Phillipson/SpeechRecognitionHelpers] https://github.com/Mark-Phillipson/SpeechRecognitionHelpers)
 
-[Download Installation File (Setup.msi)](https://github.com/Mark-Phillipson/ProgrammingDictationBox/raw/master/Setup/Setup.msi)
+[Download Installation File (Setup.msi)](https://github.com/Mark-Phillipson/SpeechRecognitionHelpers/raw/master/Setup/Setup.msi)
 
 For speed best to call from a DVC Script for example:
 
