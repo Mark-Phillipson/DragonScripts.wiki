@@ -29,6 +29,9 @@ The script name would be:
 The body of the script would be:
 
 `Sub Main`
+
     `Shell "C:\Program Files (x86)\MSP Systems\Speech Recognition Helpers\BrowseScripts.exe" _`
+
  `& " /""" & ListVar1 & """",vbNormalFocus`
+
 `End Sub`
