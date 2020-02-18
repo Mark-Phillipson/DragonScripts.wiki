@@ -16,4 +16,8 @@ The installation should also put a shortcut on your desktop.
 
 [Download Installation File (Setup.msi)](https://github.com/Mark-Phillipson/ProgrammingDictationBox/raw/master/Setup/Setup.msi)
 
+[Download One click Setup File (setup.exe)](https://raw.githubusercontent.com/Mark-Phillipson/SpeechRecognitionHelpers/master/BrowseScripts/Publish/setup.exe)
+
+
+
 [Example Video](https://www.screencast.com/t/LReujfAw)
