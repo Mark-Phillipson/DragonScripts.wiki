@@ -19,3 +19,16 @@ The installation should also put a shortcut on your desktop.
 
 
 [Example Video](https://www.screencast.com/t/LReujfAw)
+
+The script browser can now be launched via a voice command which enables you to bring up a list of scripts that match your search term. It can be very useful when you forget the name of a voice command and can only remember one or two words of it.
+
+The script name would be:
+
+`Browse Scripts <dictation>`
+
+The body of the script would be:
+
+`Sub Main`
+    `Shell "C:\Program Files (x86)\MSP Systems\Speech Recognition Helpers\BrowseScripts.exe" _`
+ `& " /""" & ListVar1 & """",vbNormalFocus`
+`End Sub`
