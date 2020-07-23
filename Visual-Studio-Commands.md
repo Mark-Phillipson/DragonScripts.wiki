@@ -13,4 +13,6 @@ One of the most useful commands that comes to mind is the ability to find and hi
 * Find Following Variable
 * Find Previous Variable
 
-![Find Command](https://github.com/Mark-Phillipson/DragonScripts/blob/master/Images/FindCommand.png)
+[KnowBrainer Find Command](https://github.com/Mark-Phillipson/DragonScripts/blob/master/Images/FindNextOrPreviousDictation.png)
+
+[Link to the XML file of the command](https://github.com/Mark-Phillipson/DragonScripts/blob/master/Find%20(NextOrPrevious)%20(dictation).xml)
