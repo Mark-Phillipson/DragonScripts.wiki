@@ -20,6 +20,12 @@ For example the top and bottom of the monitors would go from  A-Z and then 1-7 a
 
 Then the KnowBrainer voice commands would be:
 
+Alpha Bravo
+this would position the mouse on the monitor one and left click
+
+KnowBrainer script link:
+[https://github.com/Mark-Phillipson/DragonScripts/blob/master/(atoz)%20(atoz).xml](https://github.com/Mark-Phillipson/DragonScripts/blob/master/(atoz)%20(atoz).xml)
+
 Left Alpha Bravo
 this would position the mouse on Monitor 1
 
