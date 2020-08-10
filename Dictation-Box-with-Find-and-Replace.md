@@ -10,7 +10,7 @@ A fairly simple Windows Forms C# application that includes:
 
 https://github.com/Mark-Phillipson/SpeechRecognitionHelpers
 
-[Download Installation File (setup.exe)](https://voicelauncherblazor.azurewebsites.net/DictationBoxMSP/setup.exe)
+[Download Installation File (setup.msi)](https://github.com/Mark-Phillipson/SpeechRecognitionHelpers/blob/master/Setup/Setup.msi)
 
 For speed best to call from a DVC Script for example:
 
