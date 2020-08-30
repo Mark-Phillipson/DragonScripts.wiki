@@ -21,5 +21,5 @@ Note if you do edit the database and add new languages or categories, then you w
 Here is an example of the data as it is seen in the Windows Forms Voice Launcher application:
 
 [Image Link](https://github.com/Mark-Phillipson/DragonScripts/blob/master/CustomIntelliSense.png)
-
+![Screenshot](https://github.com/Mark-Phillipson/DragonScripts/blob/master/CustomIntelliSense.png)
 
