@@ -18,8 +18,8 @@ You can manually download and open the [Microsoft Access front-end](https://gith
 
 Note if you do edit the database and add new languages or categories, then you would also have to add these to the lists in the advanced scripts for it to work.
 
-Here is an example of the data as it is seen in the Microsoft Access application:
+Here is an example of the data as it is seen in the Windows Forms Voice Launcher application:
 
-[Image Link](https://github.com/Mark-Phillipson/DragonScripts/blob/master/Images/CustomIntelliSense.png)
-![Custom IntelliSense User interface](https://github.com/Mark-Phillipson/DragonScripts/blob/master/Images/CustomIntelliSense.png)
+[Image Link](https://github.com/Mark-Phillipson/DragonScripts/blob/master/CustomIntelliSense.png)
+
 
