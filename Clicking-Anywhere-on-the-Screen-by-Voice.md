@@ -1,5 +1,8 @@
 ### Options
 
+For a demonstration please see the following YouTube video:
+[YouTube video](https://youtu.be/mY4J2UBtPfc)
+
 There are several options that enable you to click on places on the screen:
 
 KnowBrainer Display Numbers (have to show each time, only works for current window)
